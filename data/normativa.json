@@ -1,0 +1,105 @@
+{
+  "description": "NCh 1333.Of78 (mod. 1987), tabla 1 riego. D.S. 53/2013 del MMA, niveles de calidad MP-1 y MP-2, tabla 2.",
+  "cutoff": "2026-12-29",
+  "elements": [
+    [
+      "Mn",
+      "Manganeso",
+      0.2
+    ],
+    [
+      "Cu",
+      "Cobre",
+      0.2
+    ],
+    [
+      "Fe",
+      "Hierro",
+      5
+    ],
+    [
+      "Cd",
+      "Cadmio",
+      0.01
+    ],
+    [
+      "Al",
+      "Aluminio",
+      5
+    ],
+    [
+      "Mo",
+      "Molibdeno",
+      0.01
+    ],
+    [
+      "Co",
+      "Cobalto",
+      0.05
+    ],
+    [
+      "Zn",
+      "Zinc",
+      2
+    ],
+    [
+      "As",
+      "Arsénico",
+      0.1
+    ],
+    [
+      "Ni",
+      "Níquel",
+      0.2
+    ],
+    [
+      "Ag",
+      "Plata",
+      0.2
+    ],
+    [
+      "Pb",
+      "Plomo",
+      5
+    ],
+    [
+      "Hg",
+      "Mercurio",
+      0.001
+    ],
+    [
+      "Cr",
+      "Cromo",
+      0.1
+    ],
+    [
+      "Se",
+      "Selenio",
+      0.02
+    ]
+  ],
+  "rivers": [
+    "Río Mapocho",
+    "Río San Francisco",
+    "Estero Yerba Loca",
+    "Río Molina"
+  ],
+  "nsca": {
+    "Pb": [
+      0.007,
+      "Disuelta"
+    ],
+    "Ni": [
+      0.02,
+      "Disuelta"
+    ],
+    "Zn": [
+      0.03,
+      "Disuelta"
+    ],
+    "Cr": [
+      0.05,
+      "Total"
+    ]
+  }
+}

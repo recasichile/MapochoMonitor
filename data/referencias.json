@@ -1,0 +1,74 @@
+{
+  "N": {
+    "name": "INN · NCh 1333.Of78, modificación 1987",
+    "title": "Requisitos de calidad del agua para diferentes usos, tabla 1 (riego).",
+    "url": "https://tefri.cl/wp-content/uploads/2019/01/NCh1333.pdf#page=8",
+    "kind": "Norma técnica"
+  },
+  "D": {
+    "name": "MMA · Decreto Supremo 53/2013",
+    "title": "Normas secundarias de calidad ambiental de la cuenca del río Maipo, artículos 4–8, tabla 2.",
+    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1063954.2014-07-04.0.0%23&nombrearchivo=Decreto-53_04-JUL-2014&radioExportar=Normas#page=5",
+    "kind": "Norma ambiental"
+  },
+  "H": {
+    "name": "DGA · Informe de fiscalización N.º 61 (2025)",
+    "title": "FD-1306-178, ensayo LADGA 207-25, tablas 5–8. Documento oficial alojado por CIPER.",
+    "url": "https://www.ciperchile.cl/wp-content/uploads/Fiscalizacio%CC%81n-DGA-Pe%CC%81rez-Caldera.pdf",
+    "kind": "Documento primario"
+  },
+  "M1": {
+    "name": "Municipalidad de Lo Barnechea · AirTestLab",
+    "title": "Anexo técnico del muestreo del 26/11/2026; informes 15539, 15547 y 15537/2026; cadena M563/2026.",
+    "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/",
+    "kind": "Publicación institucional"
+  },
+  "M2": {
+    "name": "Municipalidad de Lo Barnechea · AirTestLab (17/12/2026)",
+    "title": "Segundo muestreo, 01/12/2026. Anexo de razones respecto al límite; informes 15735, 15740 y 15730/2026. Valores reconstruidos, aproximados.",
+    "url": "https://lobarnechea.cl/Noticias/nuevo-informe-municipal-revela-que-concentracion-de-manganeso-en-la-cuenca-del-rio-mapocho-aumento-hasta-un-434-cinco-dias-despues-de-la-emergencia-ambiental/",
+    "kind": "Publicación institucional"
+  },
+  "G": {
+    "name": "Gobierno de Santiago (15/12/2026)",
+    "title": "Muestreo del 04/12/2026 en El Arrayán y Quinta Normal, por Nerthus SpA.",
+    "url": "https://www.gobiernosantiago.cl/2026/12/15/informe-del-gobierno-de-santiago-revela-que-el-manganeso-en-el-rio-mapocho-alcanzo-casi-94-veces-el-limite-para-riego/",
+    "kind": "Publicación institucional"
+  },
+  "V": {
+    "name": "Mapocho Verde · compilación de registros CEA/SMA",
+    "title": "Serie de Los Almendros, 24/11–20/12/2026 y máximos de otros elementos. Recopilada de reportes del titular y Minería Transparente; cotejo primario pendiente.",
+    "url": "https://mapochoverde.cl/texto.html",
+    "kind": "Compilación secundaria"
+  },
+  "T": {
+    "name": "TerritorialData · El río que baja",
+    "title": "Mediciones de la cuenca, reportes del titular a la SMA. Tabla de máximos por punto, 19–20/12/2026; cotejo primario pendiente.",
+    "url": "https://mapocho.territorialdata.com/mediciones/",
+    "kind": "Compilación secundaria"
+  },
+  "S": {
+    "name": "SMA · SNIFA MP-016-2026",
+    "title": "Expediente de medidas urgentes y transitorias. Reportes diarios del titular y resoluciones.",
+    "url": "https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536",
+    "kind": "Expediente oficial"
+  },
+  "U": {
+    "name": "Observatorio de Salud UDP",
+    "title": "Descargas de minera Los Bronces y contaminación del río Mapocho: mediciones reportadas de manganeso, fracciones total y disuelta.",
+    "url": "https://observatoriosalud.udp.cl/cms/wp-content/uploads/2026/12/Nota_Observatorio_Mapocho_manganeso_v2.html",
+    "kind": "Síntesis secundaria"
+  },
+  "B": {
+    "name": "DGA · Banco Nacional de Aguas",
+    "title": "Portal de estadísticas de calidad de aguas; solicitar ensayos e información histórica adicional.",
+    "url": "https://dga.mop.gob.cl/estadisticas-estaciones-dga/",
+    "kind": "Portal oficial"
+  },
+  "MT": {
+    "name": "Minería Transparente",
+    "title": "Cronología y datos compilados de calidad del agua (CC BY 4.0), con referencias al expediente SMA.",
+    "url": "https://mineriatransparente.cl/casopiloto1mapocho.html",
+    "kind": "Compilación secundaria"
+  }
+}
