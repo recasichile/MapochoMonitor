@@ -1,0 +1,67 @@
+[
+  {
+    "date": "2026-12-30",
+    "title": "San Enrique: última lectura matinal disponible",
+    "text": "La vocería del Gobierno difundió 0,485 mg/L a las 07:00. Las 19 bocatomas de riego seguían abiertas y la faena minera continuaba clausurada. El resultado de agua cruda no implica que las plantas estén operando ni certifica la recuperación ecológica.",
+    "sources": [
+      "SE30",
+      "SE29"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Plan de recuperación ambiental Mapocho–Maipo",
+    "text": "El MMA anunció seguimiento de agua, sedimentos y biodiversidad acuática en nueve estaciones, con otras dos previstas. La evaluación inicial de impacto se espera a fines de marzo de 2027; los muestreos serán semanales o quincenales durante la primera etapa. La respuesta ecológica aún debe medirse.",
+    "sources": [
+      "MMA29"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Datos públicos para Una Salud",
+    "text": "El Minsal habilitó un portal intersectorial de vigilancia y descarga de resultados preliminares. Además, la DGA destacó su visualizador de datos históricos de la cuenca del Maipo. Son fuentes prioritarias para ampliar el observatorio con trazabilidad.",
+    "sources": [
+      "SAL29",
+      "DEIS",
+      "DGAV",
+      "DGAQ"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Nuevo antecedente de la investigación de 2025",
+    "text": "CIPER informó, a partir de fuentes conocedoras de la investigación, que la SMA habría atribuido el episodio de abril–junio de 2025 a Los Bronces. Al cierre de la nota, la SMA no había respondido la solicitud de confirmación. La base ya conserva los datos tabulares DGA del 2 de junio de 2025: no se duplican ni se recalculan desde porcentajes periodísticos.",
+    "sources": [
+      "CIP",
+      "H"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Plan Una Salud para toda la cuenca",
+    "text": "La autoridad sanitaria anunció coordinación intersectorial para vigilancia, prevención y gestión de riesgos en salud humana, animal, vegetal y ambiental, incluyendo la inocuidad de los alimentos. Una concentración aislada en agua no determina riesgo sanitario ni impacto sobre una especie.",
+    "sources": [
+      "SAL28"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Riego y vigilancia de productos agrícolas",
+    "text": "La DGA dejó sin efecto su orden de cierre de captaciones de riego. En esa fecha, Salud circunscribió la medida preventiva de lechugas al predio con muestra contaminada y anunció seguimiento. Para recomendaciones vigentes, consultar siempre las autoridades; la apertura de captaciones no significa que toda la cuenca cumpla NCh 1333.",
+    "sources": [
+      "DGA26",
+      "SAL26",
+      "GOB"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Extensión del seguimiento a la desembocadura del Maipo",
+    "text": "DIRECTEMAR informó el cuarto muestreo preventivo en el curso inferior y desembocadura, dentro de seis campañas inicialmente previstas hasta el día 30. Los resultados DGA del 20 y 21 de diciembre citados por una recopilación independiente motivan vigilancia aguas abajo, pero no prueban el origen de los metales.",
+    "sources": [
+      "ARM26",
+      "OBS",
+      "OBSM"
+    ]
+  }
+]

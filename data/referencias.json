@@ -70,5 +70,143 @@
     "title": "Cronología y datos compilados de calidad del agua (CC BY 4.0), con referencias al expediente SMA.",
     "url": "https://mineriatransparente.cl/casopiloto1mapocho.html",
     "kind": "Compilación secundaria"
+  },
+  "GOB": {
+    "name": "Gobierno de Chile · Reporte Mapocho",
+    "title": "Portal oficial de la emergencia. Información sanitaria y operacional; es un sitio actualizable, no un registro estático.",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "kind": "Portal oficial"
+  },
+  "SE23": {
+    "name": "Mapocho por tramo · San Enrique",
+    "title": "Lecturas de las 07:00 del 23, 24 y 25 de diciembre; compilación de comunicados y gráficos de Gobierno y Aguas Andinas. Fracción no informada.",
+    "url": "https://mapochoportramo.cl/mediciones/san-enrique/",
+    "kind": "Compilación secundaria"
+  },
+  "SE26": {
+    "name": "Cooperativa · 26/12/2026",
+    "title": "Vocería del Gobierno y reporte de la SISS de las 07:00 del 26/12: 0,601 mg/L en San Enrique frente a 0,693 mg/L del día anterior.",
+    "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html",
+    "kind": "Prensa · vocería oficial"
+  },
+  "SE27": {
+    "name": "Emol · 27/12/2026",
+    "title": "Vocería del Ministerio de Minería: 0,470 mg/L en San Enrique a las 07:00 del 27 de diciembre.",
+    "url": "https://www.emol.com/noticias/Nacional/2026/12/27/1221067/agua-racionamiento-bronces-derrame-anglo.html",
+    "kind": "Prensa · vocería oficial"
+  },
+  "SE28": {
+    "name": "Reporte Agrícola · 28/12/2026",
+    "title": "Balance gubernamental del 28 de diciembre; concentración puntual en bocatoma San Enrique de 0,391 mg/L. Hora de la lectura corroborada en Alerta Sanitaria [ASAN].",
+    "url": "https://www.reporteagricola.cl/noticia/noticias/2026/12/rio-mapocho-bocatomas-riego-abiertas-derrame-manganeso",
+    "kind": "Prensa · reporte oficial"
+  },
+  "SE29": {
+    "name": "BioBioChile · 29/12/2026",
+    "title": "Aguas Andinas comunica 0,582 mg/L a las 07:00 en San Enrique y condiciona la reapertura de plantas a estabilidad sostenida.",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml",
+    "kind": "Prensa · declaración de sanitaria"
+  },
+  "SE30": {
+    "name": "Meganoticias · 30/12/2026",
+    "title": "Vocería del Ministerio de Minería: 0,485 mg/L a las 07:00 en San Enrique; 19 bocatomas agrícolas abiertas y faena Los Bronces aún clausurada. Unidad mg/L corroborada en DatoAmbiental [DA].",
+    "url": "https://www.meganoticias.cl/amp/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html",
+    "kind": "Prensa · vocería oficial"
+  },
+  "CDE": {
+    "name": "Consejo de Defensa del Estado · escrito alojado en SNIFA",
+    "title": "Datos de la planilla SISS al 19/12/2026, citados en el escrito del CDE, pp. 13–14; se distingue Mn disuelto. Documento público consultado, no informe de ensayo original.",
+    "url": "https://snifa.sma.gob.cl/General/Descargar/2071400009446#page=121",
+    "kind": "Documento institucional · planilla citada"
+  },
+  "ASAN": {
+    "name": "Alerta Sanitaria · recopilación ciudadana",
+    "title": "Lecturas de laboratorio atribuidas a los reportes de Anglo American/SMA para Los Almendros y Paso Marchant; cotejo de informes originales pendiente. Consultado el 30/12/2026.",
+    "url": "https://alertasanitaria.cl/",
+    "kind": "Compilación secundaria"
+  },
+  "OSD": {
+    "name": "Observatorio de Datos · LB/26, mediciones",
+    "title": "Recopilación de mediciones con fracción y hora, atribuidas a reportes en SNIFA. El observatorio original no es la autoridad fiscalizadora; informes originales no cotejados en esta edición.",
+    "url": "https://osdata.cl/es/mediciones",
+    "kind": "Compilación secundaria"
+  },
+  "OBS": {
+    "name": "Emergencia Mapocho · observatorio de datos abiertos",
+    "title": "Cronología y resultados de informes DGA 428/26–433/26, de carácter preliminar. Cifras citadas por una recopilación independiente; cotejo PDF pendiente.",
+    "url": "https://mapocho-status.vercel.app/cronologia",
+    "kind": "Compilación secundaria"
+  },
+  "OBSM": {
+    "name": "Emergencia Mapocho · impacto por área",
+    "title": "Resultados preliminares DGA 432/26, punto MA-06 de la desembocadura del Maipo (muestra 21/12). No establece causalidad con el derrame.",
+    "url": "https://mapocho-status.vercel.app/impacto",
+    "kind": "Compilación secundaria"
+  },
+  "DA": {
+    "name": "DatoAmbiental · Derrame Los Bronces en datos",
+    "title": "Tabla de resultados de manganeso atribuida a informes ambientales DGA 397/26, 405/26, 418/26, 429/26 y 439/26. Fracción no especificada en la tabla; cotejo pendiente.",
+    "url": "https://datoambiental.cl/mapocho",
+    "kind": "Compilación secundaria"
+  },
+  "DGAQ": {
+    "name": "DGA · Laboratorio Ambiental",
+    "title": "Repositorio oficial de informes de ensayo. Los archivos específicos citados por compilaciones no se pudieron abrir directamente en esta actualización.",
+    "url": "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/",
+    "kind": "Portal oficial"
+  },
+  "DGAV": {
+    "name": "DGA · 29/12/2026",
+    "title": "Difusión del visualizador oficial de calidad de aguas, que reúne más de 150.500 mediciones históricas de la cuenca del Maipo.",
+    "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/",
+    "kind": "Publicación institucional"
+  },
+  "DGA26": {
+    "name": "DGA · 26/12/2026",
+    "title": "Resolución Exenta DGA RMS 2469: deja sin efecto la orden de cierre de captaciones para riego previa.",
+    "url": "https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
+    "kind": "Publicación institucional"
+  },
+  "CIP": {
+    "name": "CIPER · 29/12/2026 · Diego Ortiz y Macarena Segovia",
+    "title": "Investigación periodística sobre el origen del episodio de 2025. CIPER atribuye la conclusión a funcionarios conocedores de la investigación de la SMA; al cierre no recibió confirmación directa de la autoridad.",
+    "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/",
+    "kind": "Investigación periodística"
+  },
+  "MMA29": {
+    "name": "Ministerio del Medio Ambiente · 29/12/2026",
+    "title": "Plan de Monitoreo y Recuperación Ambiental de la cuenca Mapocho–Maipo: agua, sedimentos y biodiversidad acuática; evaluación inicial prevista a fines de marzo de 2027.",
+    "url": "https://mma.gob.cl/ministra-toledo-anuncia-plan-de-monitoreo-y-recuperacion-ambiental-para-la-cuenca-mapocho-maipo-tras-derrames-de-los-bronces/",
+    "kind": "Publicación institucional"
+  },
+  "SAL29": {
+    "name": "Ministerio de Salud · 29/12/2026",
+    "title": "Plataforma pública intersectorial de calidad de aguas, componente del Plan Una Salud Cuenca Mapocho.",
+    "url": "https://www.minsal.cl/minsal-habilita-plataforma-de-datos-intersectoriales-estandarizados-con-la-calidad-del-agua-del-rio-mapocho/",
+    "kind": "Publicación institucional"
+  },
+  "DEIS": {
+    "name": "Minsal · vigilancia de calidad del agua",
+    "title": "Portal oficial de datos preliminares, visualizaciones y descarga. Actualización visible del 29/12/2026.",
+    "url": "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html",
+    "kind": "Portal oficial"
+  },
+  "SAL28": {
+    "name": "Ministerio de Salud · 28/12/2026",
+    "title": "Plan Una Salud para la cuenca del Mapocho: coordinación para salud humana, animal, vegetal, inocuidad alimentaria y medio ambiente.",
+    "url": "https://www.minsal.cl/ministra-chomali-anuncia-plan-para-la-cuenca-del-mapocho-con-enfoque-intersectorial-para-proteger-la-salud-la-seguridad-de-los-alimentos-y-el-medio-ambiente/",
+    "kind": "Publicación institucional"
+  },
+  "SAL26": {
+    "name": "Ministerio de Salud · 26/12/2026",
+    "title": "Restricción de lechugas limitada al predio con muestra contaminada; seguimiento y contramuestras previstos. Información fechada, no recomendación sanitaria permanente.",
+    "url": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/",
+    "kind": "Publicación institucional"
+  },
+  "ARM26": {
+    "name": "DIRECTEMAR · monitoreo preventivo del Maipo",
+    "title": "Cuarta campaña del 26/12: vigilancia de la posible llegada de contaminantes al océano, con seis muestreos iniciales programados hasta el 30/12.",
+    "url": "https://www.directemar.cl/autoridad-maritima-realiza-cuarto-monitoreo-preventivo-en-la-desembocadura",
+    "kind": "Publicación institucional"
   }
 }
