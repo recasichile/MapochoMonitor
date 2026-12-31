@@ -1,6 +1,6 @@
 {
   "description": "NCh 1333.Of78 (mod. 1987), tabla 1 riego. D.S. 53/2013 del MMA, niveles de calidad MP-1 y MP-2, tabla 2.",
-  "cutoff": "2026-12-30",
+  "cutoff": "2026-12-31",
   "elements": [
     [
       "Mn",
@@ -83,7 +83,8 @@
     "Río San Francisco",
     "Estero Yerba Loca",
     "Río Molina",
-    "Río Maipo"
+    "Río Maipo",
+    "Estero Plomito-Dolores"
   ],
   "nsca": {
     "Pb": [

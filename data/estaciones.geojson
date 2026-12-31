@@ -1,0 +1,1543 @@
+{
+  "type": "FeatureCollection",
+  "name": "MapochoMonitor — estaciones",
+  "metadata": {
+    "crs": "WGS84 longitud/latitud (EPSG:4326), UTM fuente EPSG:32719",
+    "cutoff": "2026-12-31",
+    "note": "Ubicaciones de red publicadas, no coordenadas de cada ensayo; puntos sin ubicación corroborada no se dibujan."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "E1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.357217,
+          -33.30868
+        ]
+      },
+      "properties": {
+        "code": "E1",
+        "name": "San Francisco antes de Yerba Loca",
+        "river": "Río San Francisco",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 373653,
+          "north": 6313670,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.398159,
+          -33.372332
+        ]
+      },
+      "properties": {
+        "code": "E2",
+        "name": "San Francisco antes del río Molina",
+        "river": "Río San Francisco",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 369936,
+          "north": 6306562,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.336554,
+          -33.177659
+        ]
+      },
+      "properties": {
+        "code": "E3",
+        "name": "Confluencia estero La Disputada",
+        "river": "Río San Francisco",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 375391,
+          "north": 6328222,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-029",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-030",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-031",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-032",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-033",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-034",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.337484,
+          -33.175377
+        ]
+      },
+      "properties": {
+        "code": "E4",
+        "name": "Estero Plomito-Dolores",
+        "river": "Estero Plomito-Dolores",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 375301,
+          "north": 6328474,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v12-009",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12-010",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.355701,
+          -33.34875
+        ]
+      },
+      "properties": {
+        "code": "E5",
+        "name": "Yerba Loca antes junta San Francisco",
+        "river": "Estero Yerba Loca",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 373852,
+          "north": 6309229,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.386443,
+          -33.377776
+        ]
+      },
+      "properties": {
+        "code": "E6",
+        "name": "Molina antes junta San Francisco",
+        "river": "Río Molina",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 371034,
+          "north": 6305973,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.450823,
+          -33.3707
+        ]
+      },
+      "properties": {
+        "code": "E7",
+        "name": "Los Almendros · red fluvial SMA/DGA",
+        "river": "Río Mapocho",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 365034,
+          "north": 6306676,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-035",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-036",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.520812,
+          -33.370998
+        ]
+      },
+      "properties": {
+        "code": "E8",
+        "name": "Mapocho después de estero Hualtatas",
+        "river": "Río Mapocho",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 358523,
+          "north": 6306550,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.82371,
+          -33.447231
+        ]
+      },
+      "properties": {
+        "code": "E9",
+        "name": "Mapocho después de estero Colina",
+        "river": "Río Mapocho",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 330490,
+          "north": 6297644,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-040",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.802864,
+          -33.492517
+        ]
+      },
+      "properties": {
+        "code": "E10",
+        "name": "Mapocho después de Zanjón de la Aguada",
+        "river": "Río Mapocho",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 332515,
+          "north": 6292656,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.974637,
+          -33.681627
+        ]
+      },
+      "properties": {
+        "code": "E11",
+        "name": "Mapocho en El Monte",
+        "river": "Río Mapocho",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 316955,
+          "north": 6271394,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-037",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-038",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-039",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.918253,
+          -33.729415
+        ]
+      },
+      "properties": {
+        "code": "E12",
+        "name": "Maipo en puente Naltahua",
+        "river": "Río Maipo",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 322281,
+          "north": 6266193,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.530488,
+          -33.767564
+        ]
+      },
+      "properties": {
+        "code": "E13",
+        "name": "Maipo en Cabimbao",
+        "river": "Río Maipo",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 265651,
+          "north": 6260738,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-041",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.618889,
+          -33.621179
+        ]
+      },
+      "properties": {
+        "code": "E14",
+        "name": "Maipo en desembocadura (CA)",
+        "river": "Río Maipo",
+        "network": "Plan SMA 2026",
+        "source": "GEO_SMA",
+        "utm": {
+          "east": 257050,
+          "north": 6276770,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "station_code": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SF-VTO",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.33665,
+          -33.182583
+        ]
+      },
+      "properties": {
+        "code": "SF-VTO",
+        "name": "Trampa de Piedra · túnel Ortiga",
+        "river": "Río San Francisco",
+        "network": "Red RCA titular / CEA",
+        "source": "GEO_CEA",
+        "utm": {
+          "east": 375389,
+          "north": 6327676,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d244",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto de la RCA 3159/2007. Las asociaciones por código o por nombre/red se distinguen; no implica cotejo individual de coordenadas de cada muestra.",
+        "station_code": "9-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SF-PMS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.344919,
+          -33.249199
+        ]
+      },
+      "properties": {
+        "code": "SF-PMS",
+        "name": "San Francisco en Paso Marchant",
+        "river": "Río San Francisco",
+        "network": "Red RCA titular / CEA",
+        "source": "GEO_CEA",
+        "utm": {
+          "east": 374713,
+          "north": 6320280,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d247",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d249",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d252",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-021",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Punto de la RCA 3159/2007. Las asociaciones por código o por nombre/red se distinguen; no implica cotejo individual de coordenadas de cada muestra.",
+        "station_code": "9-87"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SF-AYL",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.36411,
+          -33.340902
+        ]
+      },
+      "properties": {
+        "code": "SF-AYL",
+        "name": "San Francisco antes de Yerba Loca · RCA",
+        "river": "Río San Francisco",
+        "network": "Red RCA titular / CEA",
+        "source": "GEO_CEA",
+        "utm": {
+          "east": 373058,
+          "north": 6310089,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d248",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d250",
+            "quality": "nombre_red"
+          }
+        ],
+        "note": "Punto de la RCA 3159/2007. Las asociaciones por código o por nombre/red se distinguen; no implica cotejo individual de coordenadas de cada muestra.",
+        "station_code": "9-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "YL-ASF",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.364071,
+          -33.344591
+        ]
+      },
+      "properties": {
+        "code": "YL-ASF",
+        "name": "Yerba Loca antes junta San Francisco · RCA",
+        "river": "Estero Yerba Loca",
+        "network": "Red RCA titular / CEA",
+        "source": "GEO_CEA",
+        "utm": {
+          "east": 373067,
+          "north": 6309680,
+          "epsg": 32719
+        },
+        "links": [],
+        "note": "Punto de la RCA 3159/2007. Las asociaciones por código o por nombre/red se distinguen; no implica cotejo individual de coordenadas de cada muestra.",
+        "station_code": "9-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RM-LA",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.39812,
+          -33.373893
+        ]
+      },
+      "properties": {
+        "code": "RM-LA",
+        "name": "Los Almendros · red titular RCA",
+        "river": "Río Mapocho",
+        "network": "Red RCA titular / CEA",
+        "source": "GEO_CEA",
+        "utm": {
+          "east": 369942,
+          "north": 6306389,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d201",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d202",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d203",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d204",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d205",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d206",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d207",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d208",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d209",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d210",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d211",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d212",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d213",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d214",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d215",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d216",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d217",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d218",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d219",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d220",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d221",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d222",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d223",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d224",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d225",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d226",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d227",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d228",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d229",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d230",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d231",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d232",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d233",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d234",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d235",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d236",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d237",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d238",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d239",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d242",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d243",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "d253",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v11-015",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-016",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-017",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-018",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-019",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-020",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-023",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-025",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-027",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Punto de la RCA 3159/2007. Las asociaciones por código o por nombre/red se distinguen; no implica cotejo individual de coordenadas de cada muestra.",
+        "station_code": "9-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRA-OBS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.364945,
+          -33.338602
+        ]
+      },
+      "properties": {
+        "code": "FRA-OBS",
+        "name": "San Francisco · FRA NSCA OBS",
+        "river": "Río San Francisco",
+        "network": "Red NSCA / DGA",
+        "source": "GEO_NSCA",
+        "utm": {
+          "east": 372977,
+          "north": 6310343,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d0",
+            "quality": "codigo"
+          },
+          {
+            "id": "d1",
+            "quality": "codigo"
+          },
+          {
+            "id": "d2",
+            "quality": "codigo"
+          },
+          {
+            "id": "d3",
+            "quality": "codigo"
+          },
+          {
+            "id": "d4",
+            "quality": "codigo"
+          },
+          {
+            "id": "d5",
+            "quality": "codigo"
+          },
+          {
+            "id": "d6",
+            "quality": "codigo"
+          },
+          {
+            "id": "d7",
+            "quality": "codigo"
+          },
+          {
+            "id": "d8",
+            "quality": "codigo"
+          },
+          {
+            "id": "d9",
+            "quality": "codigo"
+          },
+          {
+            "id": "d10",
+            "quality": "codigo"
+          },
+          {
+            "id": "d11",
+            "quality": "codigo"
+          },
+          {
+            "id": "d12",
+            "quality": "codigo"
+          },
+          {
+            "id": "d13",
+            "quality": "codigo"
+          },
+          {
+            "id": "d14",
+            "quality": "codigo"
+          },
+          {
+            "id": "d15",
+            "quality": "codigo"
+          },
+          {
+            "id": "d16",
+            "quality": "codigo"
+          },
+          {
+            "id": "d17",
+            "quality": "codigo"
+          },
+          {
+            "id": "d18",
+            "quality": "codigo"
+          },
+          {
+            "id": "d19",
+            "quality": "codigo"
+          },
+          {
+            "id": "d20",
+            "quality": "codigo"
+          },
+          {
+            "id": "d21",
+            "quality": "codigo"
+          },
+          {
+            "id": "d22",
+            "quality": "codigo"
+          },
+          {
+            "id": "d23",
+            "quality": "codigo"
+          },
+          {
+            "id": "d24",
+            "quality": "codigo"
+          },
+          {
+            "id": "d25",
+            "quality": "codigo"
+          },
+          {
+            "id": "d26",
+            "quality": "codigo"
+          },
+          {
+            "id": "d27",
+            "quality": "codigo"
+          },
+          {
+            "id": "d28",
+            "quality": "codigo"
+          },
+          {
+            "id": "d29",
+            "quality": "codigo"
+          },
+          {
+            "id": "d30",
+            "quality": "codigo"
+          },
+          {
+            "id": "d31",
+            "quality": "codigo"
+          },
+          {
+            "id": "d32",
+            "quality": "codigo"
+          },
+          {
+            "id": "d33",
+            "quality": "codigo"
+          },
+          {
+            "id": "d34",
+            "quality": "codigo"
+          },
+          {
+            "id": "d35",
+            "quality": "codigo"
+          },
+          {
+            "id": "d36",
+            "quality": "codigo"
+          },
+          {
+            "id": "d37",
+            "quality": "codigo"
+          },
+          {
+            "id": "d38",
+            "quality": "codigo"
+          },
+          {
+            "id": "d39",
+            "quality": "codigo"
+          },
+          {
+            "id": "d40",
+            "quality": "codigo"
+          },
+          {
+            "id": "d41",
+            "quality": "codigo"
+          },
+          {
+            "id": "d42",
+            "quality": "codigo"
+          },
+          {
+            "id": "d43",
+            "quality": "codigo"
+          },
+          {
+            "id": "d44",
+            "quality": "codigo"
+          },
+          {
+            "id": "d45",
+            "quality": "codigo"
+          },
+          {
+            "id": "d46",
+            "quality": "codigo"
+          },
+          {
+            "id": "d47",
+            "quality": "codigo"
+          },
+          {
+            "id": "d48",
+            "quality": "codigo"
+          },
+          {
+            "id": "d49",
+            "quality": "codigo"
+          },
+          {
+            "id": "d50",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-001",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-002",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-003",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-004",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-005",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-006",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-011",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-012",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-013",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-014",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Estación de la red de observación NSCA. La vinculación por código no sustituye la verificación de coordenadas de cada muestra.",
+        "station_code": "05721002-8"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "EYL-OBS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.36403,
+          -33.344681
+        ]
+      },
+      "properties": {
+        "code": "EYL-OBS",
+        "name": "Yerba Loca · EYL NSCA OBS",
+        "river": "Estero Yerba Loca",
+        "network": "Red NSCA / DGA",
+        "source": "GEO_NSCA",
+        "utm": {
+          "east": 373071,
+          "north": 6309670,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d51",
+            "quality": "codigo"
+          },
+          {
+            "id": "d52",
+            "quality": "codigo"
+          },
+          {
+            "id": "d53",
+            "quality": "codigo"
+          },
+          {
+            "id": "d54",
+            "quality": "codigo"
+          },
+          {
+            "id": "d55",
+            "quality": "codigo"
+          },
+          {
+            "id": "d56",
+            "quality": "codigo"
+          },
+          {
+            "id": "d57",
+            "quality": "codigo"
+          },
+          {
+            "id": "d58",
+            "quality": "codigo"
+          },
+          {
+            "id": "d59",
+            "quality": "codigo"
+          },
+          {
+            "id": "d60",
+            "quality": "codigo"
+          },
+          {
+            "id": "d61",
+            "quality": "codigo"
+          },
+          {
+            "id": "d62",
+            "quality": "codigo"
+          },
+          {
+            "id": "d63",
+            "quality": "codigo"
+          },
+          {
+            "id": "d64",
+            "quality": "codigo"
+          },
+          {
+            "id": "d65",
+            "quality": "codigo"
+          },
+          {
+            "id": "d66",
+            "quality": "codigo"
+          },
+          {
+            "id": "d67",
+            "quality": "codigo"
+          },
+          {
+            "id": "d68",
+            "quality": "codigo"
+          },
+          {
+            "id": "d69",
+            "quality": "codigo"
+          },
+          {
+            "id": "d70",
+            "quality": "codigo"
+          },
+          {
+            "id": "d71",
+            "quality": "codigo"
+          },
+          {
+            "id": "d72",
+            "quality": "codigo"
+          },
+          {
+            "id": "d73",
+            "quality": "codigo"
+          },
+          {
+            "id": "d74",
+            "quality": "codigo"
+          },
+          {
+            "id": "d75",
+            "quality": "codigo"
+          },
+          {
+            "id": "d76",
+            "quality": "codigo"
+          },
+          {
+            "id": "d77",
+            "quality": "codigo"
+          },
+          {
+            "id": "d78",
+            "quality": "codigo"
+          },
+          {
+            "id": "d79",
+            "quality": "codigo"
+          },
+          {
+            "id": "d80",
+            "quality": "codigo"
+          },
+          {
+            "id": "d81",
+            "quality": "codigo"
+          },
+          {
+            "id": "d82",
+            "quality": "codigo"
+          },
+          {
+            "id": "d83",
+            "quality": "codigo"
+          },
+          {
+            "id": "d84",
+            "quality": "codigo"
+          },
+          {
+            "id": "d85",
+            "quality": "codigo"
+          },
+          {
+            "id": "d86",
+            "quality": "codigo"
+          },
+          {
+            "id": "d87",
+            "quality": "codigo"
+          },
+          {
+            "id": "d88",
+            "quality": "codigo"
+          },
+          {
+            "id": "d89",
+            "quality": "codigo"
+          },
+          {
+            "id": "d90",
+            "quality": "codigo"
+          },
+          {
+            "id": "d91",
+            "quality": "codigo"
+          },
+          {
+            "id": "d92",
+            "quality": "codigo"
+          },
+          {
+            "id": "d93",
+            "quality": "codigo"
+          },
+          {
+            "id": "d94",
+            "quality": "codigo"
+          },
+          {
+            "id": "d95",
+            "quality": "codigo"
+          },
+          {
+            "id": "d96",
+            "quality": "codigo"
+          },
+          {
+            "id": "d97",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-007",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12-008",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Estación de la red de observación NSCA. La vinculación por código no sustituye la verificación de coordenadas de cada muestra.",
+        "station_code": "05721001-K"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MOL-OBS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.396458,
+          -33.37347
+        ]
+      },
+      "properties": {
+        "code": "MOL-OBS",
+        "name": "Molina · MOL NSCA OBS",
+        "river": "Río Molina",
+        "network": "Red NSCA / DGA",
+        "source": "GEO_NSCA",
+        "utm": {
+          "east": 370096,
+          "north": 6306438,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "d98",
+            "quality": "codigo"
+          },
+          {
+            "id": "d99",
+            "quality": "codigo"
+          },
+          {
+            "id": "d100",
+            "quality": "codigo"
+          },
+          {
+            "id": "d101",
+            "quality": "codigo"
+          },
+          {
+            "id": "d102",
+            "quality": "codigo"
+          },
+          {
+            "id": "d103",
+            "quality": "codigo"
+          },
+          {
+            "id": "d104",
+            "quality": "codigo"
+          },
+          {
+            "id": "d105",
+            "quality": "codigo"
+          },
+          {
+            "id": "d106",
+            "quality": "codigo"
+          },
+          {
+            "id": "d107",
+            "quality": "codigo"
+          },
+          {
+            "id": "d108",
+            "quality": "codigo"
+          },
+          {
+            "id": "d109",
+            "quality": "codigo"
+          },
+          {
+            "id": "d110",
+            "quality": "codigo"
+          },
+          {
+            "id": "d111",
+            "quality": "codigo"
+          },
+          {
+            "id": "d112",
+            "quality": "codigo"
+          },
+          {
+            "id": "d113",
+            "quality": "codigo"
+          },
+          {
+            "id": "d114",
+            "quality": "codigo"
+          },
+          {
+            "id": "d115",
+            "quality": "codigo"
+          },
+          {
+            "id": "d116",
+            "quality": "codigo"
+          },
+          {
+            "id": "d117",
+            "quality": "codigo"
+          },
+          {
+            "id": "d118",
+            "quality": "codigo"
+          },
+          {
+            "id": "d119",
+            "quality": "codigo"
+          },
+          {
+            "id": "d120",
+            "quality": "codigo"
+          },
+          {
+            "id": "d121",
+            "quality": "codigo"
+          },
+          {
+            "id": "d122",
+            "quality": "codigo"
+          },
+          {
+            "id": "d123",
+            "quality": "codigo"
+          },
+          {
+            "id": "d124",
+            "quality": "codigo"
+          },
+          {
+            "id": "d125",
+            "quality": "codigo"
+          },
+          {
+            "id": "d126",
+            "quality": "codigo"
+          },
+          {
+            "id": "d127",
+            "quality": "codigo"
+          },
+          {
+            "id": "d128",
+            "quality": "codigo"
+          },
+          {
+            "id": "d129",
+            "quality": "codigo"
+          },
+          {
+            "id": "d130",
+            "quality": "codigo"
+          },
+          {
+            "id": "d131",
+            "quality": "codigo"
+          },
+          {
+            "id": "d132",
+            "quality": "codigo"
+          },
+          {
+            "id": "d133",
+            "quality": "codigo"
+          },
+          {
+            "id": "d134",
+            "quality": "codigo"
+          },
+          {
+            "id": "d135",
+            "quality": "codigo"
+          },
+          {
+            "id": "d136",
+            "quality": "codigo"
+          },
+          {
+            "id": "d137",
+            "quality": "codigo"
+          },
+          {
+            "id": "d138",
+            "quality": "codigo"
+          },
+          {
+            "id": "d139",
+            "quality": "codigo"
+          },
+          {
+            "id": "d140",
+            "quality": "codigo"
+          },
+          {
+            "id": "d141",
+            "quality": "codigo"
+          },
+          {
+            "id": "d142",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Estación de la red de observación NSCA. La vinculación por código no sustituye la verificación de coordenadas de cada muestra.",
+        "station_code": "05720001-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MA-6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.599893,
+          -33.631317
+        ]
+      },
+      "properties": {
+        "code": "MA-6",
+        "name": "Desembocadura Maipo · MA-6 NSCA",
+        "river": "Río Maipo",
+        "network": "Red NSCA / DGA",
+        "source": "GEO_NSCA",
+        "utm": {
+          "east": 258841,
+          "north": 6275690,
+          "epsg": 32719
+        },
+        "links": [
+          {
+            "id": "v11-043",
+            "quality": "codigo"
+          },
+          {
+            "id": "v11-044",
+            "quality": "codigo"
+          }
+        ],
+        "note": "Estación de la red de observación NSCA. La vinculación por código no sustituye la verificación de coordenadas de cada muestra.",
+        "station_code": "MA-6"
+      }
+    }
+  ]
+}

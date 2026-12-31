@@ -1,11 +1,49 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Revisión documental y georreferenciación",
+    "text": "Al cierre de esta revisión no se localizó una nueva lectura oficial de San Enrique del 31 de diciembre. La última confirmada es la del 30/12 (07:00). Se incorpora la red fluvial E1–E14 solicitada por SMA, junto con puntos de la RCA del titular y estaciones de observación NSCA. El RETC dispone de capas y datos abiertos que serán priorizados para nuevas integraciones.",
+    "sources": [
+      "GOB30",
+      "GEO_SMA",
+      "GEO_CEA",
+      "GEO_NSCA",
+      "RETGEO",
+      "RETC"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Naciones Unidas: informe de situación N.º 3",
+    "text": "Con corte a las 10:30 del 30/12, Naciones Unidas Chile confirma que la situación sigue sin resolverse pese a la mayor estabilidad. Resume la extensión de la suspensión de extracción y procesamiento de cobre hasta al menos el 15 de enero y la necesidad de vigilar las soluciones remanentes, aguas, sedimentos y suelos. Confirma la lectura de San Enrique ya registrada; no se incorpora como medición adicional.",
+    "sources": [
+      "ONU30"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "O’Higgins refuerza vigilancia costera y coordinación preventiva",
+    "text": "El MMA informó la constitución de una mesa técnica permanente en O’Higgins. Según los antecedentes revisados, los muestreos de los sectores costeros evaluados de esa región no mostraban a esa fecha indicios de afectación atribuible a Los Bronces. Se mantendrá la vigilancia. No permite generalizar ese resultado a la desembocadura del río Maipo ni afirmar recuperación ecológica.",
+    "sources": [
+      "MMAOH30"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Avance de medidas operacionales y solicitud de reparación",
+    "text": "El Gobierno informó 14 de 22 proyectos exigidos terminados, piscinas de acopio entre 50 y 52 % y la solicitud de habilitar un fondo para responder a los daños. Las 19 bocatomas agrícolas continuaban operativas. La emergencia y fiscalización seguían vigentes; estos avances no equivalen a recuperación ecológica.",
+    "sources": [
+      "GOB30"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "San Enrique: última lectura matinal disponible",
     "text": "La vocería del Gobierno difundió 0,485 mg/L a las 07:00. Las 19 bocatomas de riego seguían abiertas y la faena minera continuaba clausurada. El resultado de agua cruda no implica que las plantas estén operando ni certifica la recuperación ecológica.",
     "sources": [
+      "GOB30",
       "SE30",
-      "SE29"
+      "GOB29"
     ]
   },
   {

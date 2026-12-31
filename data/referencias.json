@@ -208,5 +208,101 @@
     "title": "Cuarta campaña del 26/12: vigilancia de la posible llegada de contaminantes al océano, con seis muestreos iniciales programados hasta el 30/12.",
     "url": "https://www.directemar.cl/autoridad-maritima-realiza-cuarto-monitoreo-preventivo-en-la-desembocadura",
     "kind": "Publicación institucional"
+  },
+  "GOB23": {
+    "name": "Gobierno de Chile · 23/12/2026",
+    "title": "Reporte del 23 de diciembre: 0,95 mg/L de manganeso en San Enrique a las 07:00.",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-autoridades-impulsan-acciones-legales/",
+    "kind": "Publicación institucional"
+  },
+  "GOB24": {
+    "name": "Gobierno de Chile · 24/12/2026",
+    "title": "Balance del 24: 0,83 mg/L de manganeso en San Enrique. La hora proviene de la compilación previa [SE23].",
+    "url": "https://www.gob.cl/noticias/los-bronces-gobierno-presenta-querella-contra-anglo-american-y-o/",
+    "kind": "Publicación institucional"
+  },
+  "GOB26": {
+    "name": "Gobierno de Chile · 26/12/2026",
+    "title": "Balance del 26: 0,601 mg/L en San Enrique a las 07:00 y lectura del día anterior de 0,693 mg/L.",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-reabren-las-19-bocatomas-de-riego-y-le/",
+    "kind": "Publicación institucional"
+  },
+  "GOB27": {
+    "name": "Gobierno de Chile · 27/12/2026",
+    "title": "Lectura matinal 0,470 mg/L; paralización renovada hasta el 15/01/2027.",
+    "url": "https://www.gob.cl/noticias/los-bronces-extienden-paralizacion-de-la-faena-hasta-el-15-de-en/",
+    "kind": "Publicación institucional"
+  },
+  "GOB29": {
+    "name": "Gobierno de Chile · 29/12/2026",
+    "title": "Reporte de San Enrique de las 07:00: 0,582 mg/L; la emergencia permanece vigente.",
+    "url": "https://www.gob.cl/noticias/los-bronces-faena-se-mantiene-sin-nuevos-derrames-pese-al-aument/",
+    "kind": "Publicación institucional"
+  },
+  "GOB30": {
+    "name": "Gobierno de Chile · 30/12/2026",
+    "title": "Balance oficial: 0,485 mg/L en San Enrique a las 07:00; 14 de 22 obras terminadas, 19 captaciones de riego operativas y solicitud de fondo de reparación.",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-14-de-los-22-proyectos-exigidos-a-angl/",
+    "kind": "Publicación institucional"
+  },
+  "GEO_SMA": {
+    "name": "SMA · Programa de vigilancia Mapocho–Maipo, diciembre 2026",
+    "title": "Tabla 1, estaciones fluviales E1–E14, coordenadas UTM WGS84 huso 19 Sur. Son puntos requeridos para seguimiento, no evidencia por sí mismos de muestras ni de contaminación.",
+    "url": "https://snifa.sma.gob.cl/General/Descargar/2061200102081",
+    "kind": "Documento primario · coordenadas"
+  },
+  "GEO_CEA": {
+    "name": "Anglo American Sur · reporte diario MUT 02/12/2026",
+    "title": "Reporte a la SMA, tabla 3, 5 puntos de monitoreo RCA 3159/2007. Coordenadas UTM WGS84 zona 19; no corresponden necesariamente a las estaciones DGA de nombre parecido.",
+    "url": "https://snifa.sma.gob.cl/General/Descargar/2071300009351",
+    "kind": "Documento primario del titular · coordenadas"
+  },
+  "GEO_NSCA": {
+    "name": "SMA · Res. Ex. 1799/2020, red de observación",
+    "title": "Tabla de estaciones NSCA cuenca Maipo (páginas 4–6), coordenadas UTM WGS84 huso 19. Códigos FRA, EYL, MOL y MA-6.",
+    "url": "https://transparencia.sma.gob.cl/doc/resoluciones/RESOL_EXENTA_SMA_2020/RESOL%20EXENTA%20N%201799%20SMA.PDF",
+    "kind": "Documento primario · coordenadas"
+  },
+  "RETC": {
+    "name": "MMA · RETC · Datos abiertos Mapocho",
+    "title": "Repositorio oficial de calidad de aguas, normativa y geodatos. El catálogo de capas geográficas indica última actualización UTC 30/12/2026. Los archivos completos aún no se integraron.",
+    "url": "https://datosretc.mma.gob.cl/group/datos-abiertos-mapocho",
+    "kind": "Portal oficial"
+  },
+  "RETGEO": {
+    "name": "MMA · RETC · Capas geográficas",
+    "title": "Catálogo de GeoJSON de estaciones y áreas de vigilancia, consultado el 31/12/2026. Los puntos de esta edición fueron transcritos de documentos SMA, no importados de esta capa.",
+    "url": "https://datosretc.mma.gob.cl/dataset/capas-geograficas",
+    "kind": "Portal oficial"
+  },
+  "SINIA": {
+    "name": "MMA · SINIA · Contingencia Río Mapocho",
+    "title": "Catálogo de fuentes oficiales, datos abiertos, investigaciones universitarias y reportes ambientales.",
+    "url": "https://sinia.mma.gob.cl/contingencia-rio-mapocho/",
+    "kind": "Portal oficial"
+  },
+  "USACH": {
+    "name": "DIINF USACH · Derrame de Los Bronces en el río Mapocho",
+    "title": "Tabla de mediciones DGA con resultados de Mn total y disuelto; ensayos 391/26, 397/26 y 405/26. Recopilación universitaria, ensayo original pendiente de cotejo.",
+    "url": "https://mvillalobosc.diinf.usach.cl/LosBronces/",
+    "kind": "Compilación secundaria"
+  },
+  "OBSFRA": {
+    "name": "Emergencia Mapocho · observatorio de datos abiertos",
+    "title": "Informe DGA 439/26, muestra FRA NSCA OBS 22/12 13:52; concentraciones citadas por el observatorio. No informa fracción en el extracto consultado.",
+    "url": "https://mapocho-status.vercel.app/",
+    "kind": "Compilación secundaria"
+  },
+  "ONU30": {
+    "name": "Naciones Unidas Chile",
+    "title": "Situation Report N.º 3: Environmental Emergency – Los Bronces Mine, Chile (corte 30/12/2026, 10:30 h). Compilación institucional, no informe individual de laboratorio.",
+    "url": "https://chile.un.org/sites/default/files/2026-12/SitRep%20N3%20Los%20Bronces%2030%20Dec%20-am_VF.pdf",
+    "kind": "Informe de situación institucional"
+  },
+  "MMAOH30": {
+    "name": "Ministerio del Medio Ambiente · Región de O’Higgins",
+    "title": "Autoridades establecen mesa técnica permanente para prevenir riesgos asociados a derrames mineros (30/12/2026).",
+    "url": "https://mma.gob.cl/ohiggins-autoridades-establecen-mesa-tecnica-permanente-para-prevenir-riesgos-asociados-a-derrames-mineros/",
+    "kind": "Comunicado institucional"
   }
 }

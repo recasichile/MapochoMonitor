@@ -1,20 +1,19 @@
-# MapochoMonitor v1.1
+# MapochoMonitor v1.2
 
 Observatorio independiente de calidad del agua y elementos potencialmente tóxicos de la cuenca Mapocho–Maipo, Chile. Herramienta educativa y de investigación desde la medicina de la conservación y Una Salud.
 
-**Proyecto de Jorge Leichtle · 2026.** Corte documental: 30 de diciembre de 2026.
+**Proyecto de Jorge Leichtle · 2026.** Corte documental: 31 de diciembre de 2026.
 
-## Actualización incremental v1.1 (30/12/2026)
+## Versión 1.2 (31/12/2026)
 
-Si ya tienes publicada la v1.0 en GitHub Pages, descomprime el paquete y sube los archivos y carpetas interiores a la raíz de `main`. Confirma la sustitución de los archivos de igual nombre. No elimines archivos del repositorio ni cambies GitHub Pages. Esta actualización conserva intactos los 159 registros históricos y los 95 del incidente de la v1.0; incorpora 44 resultados adicionales (298 en total, 139 del incidente). No modifica `registros_historicos.json` ni los registros locales del navegador.
+Si ya publicaste la v1.1, descomprime el paquete y sube **todos los archivos y carpetas interiores** a la raíz de la rama `main`, sustituyendo los archivos existentes. El paquete está completo y conserva los 298 registros anteriores, incluidos los 159 históricos. Añade 14 resultados recuperados de publicaciones secundarias (312 registros en total), mejora el respaldo documental de siete lecturas matinales de San Enrique sin modificar sus valores, e incorpora un inventario espacial de 23 puntos.
 
-- Lecturas de las 07:00 de San Enrique del 23 al 30 de diciembre: fracción no indicada en las publicaciones; se distingue de los resultados de Mn disuelto, de los máximos diarios y de las muestras de aguas arriba de la planta.
-- Se añaden resultados del 19 de diciembre de la planilla de la SISS citada en un escrito institucional del CDE (SNIFA), y otras mediciones de Los Almendros, San Francisco y Maipo atribuidas a los informes DGA/SMA en fuentes secundarias.
-- **38 de los 44 resultados añadidos son secundarios**: el informe de laboratorio original no pudo cotejarse. Los otros seis están respaldados por el escrito CDE consultado, que cita una planilla SISS, no por el informe de ensayo individual. El portal muestra este estado.
-- Para el 28/12, se usa la lectura puntual matinal de 0,391 mg/L publicada en el balance del día, no 0,544 mg/L de una compilación sin horario cotejado. Para el 24/12 se conserva 0,83 mg/L, tal como lo publica la fuente consultada, sin añadir precisión.
-- El episodio de 2025 dispone de registros tabulares DGA en la base original. Se agrega el antecedente periodístico del 29/12 sin duplicar las mediciones ni convertir porcentajes de prensa en concentraciones.
-- Se agrega el nuevo apartado de actualidad ambiental: seguimiento oficial anunciado de agua, sedimentos y biodiversidad, Plan Una Salud y acceso a portales oficiales.
-- El río Maipo se amplía como curso independiente. Las cifras preliminares no prueban causalidad con la descarga; tampoco corresponde aplicar automáticamente la norma secundaria para áreas MP-1 / MP-2 a la desembocadura.
+- 14 estaciones E1–E14 del programa fluvial SMA, 5 puntos de la RCA del titular / CEA y 4 estaciones de la red NSCA/DGA. Coordenadas extraídas de las tablas de documentos primarios y transformadas de UTM WGS84 huso 19S a longitud/latitud WGS84.
+- 230 registros vinculados explícitamente por código o por denominación/red; 82 quedan sin asociación cartográfica cotejada. Asociar una estación por nombre no equivale a verificar las coordenadas de cada muestra. Los Almendros E7 y RM-LA se mantienen separados por sus distintas coordenadas y redes. San Enrique no se ubica por aproximación; se consulta en la lista de registros sin ubicación cotejada.
+- Mapa interactivo con filtros propios por elemento, fracción, periodo, fecha, red y respaldo; detalle, historial por punto, exportación CSV y descarga GeoJSON. Se representa el máximo cuantificado de la última fecha disponible, de la fecha exacta o del periodo, según el selector. Los registros censurados se distinguen y no se clasifican como concentraciones cuantificadas. Puntos sin registros se representan en gris. Las razones se refieren exclusivamente a la NCh 1333 para riego; no se estima riesgo ecológico ni se interpolan valores entre puntos.
+- Se incorpora cartografía Leaflet 1.9.4 y OpenStreetMap, cargada al abrir el mapa; si no hay acceso a esos servicios, permanece disponible la vista interactiva de las coordenadas UTM documentadas.
+- Último valor matinal confirmado en San Enrique: 0,485 mg/L el 30/12/2026 a las 07:00. No se localizó una lectura oficial del 31/12 al cierre de la revisión. El corte documental es una fecha de revisión, no de muestreo. Se incorpora el avance de medidas del comunicado oficial del 30/12 la referencia al catálogo RETC de datos/capas, el informe de situación N.º 3 de Naciones Unidas Chile (30/12, 10:30), y la nueva mesa preventiva y vigilancia costera informada por MMA O’Higgins el 30/12.
+- Incorporación retrospectiva de 14 resultados del San Francisco y otros afluentes (26/11, 01/12, 04/12 y 22/12); publicaciones secundarias pendientes de cotejo con sus ensayos originales. No son mediciones del 31/12.
 
 ### Publicación inicial en GitHub Pages
 1. Crear un repositorio llamado `MapochoMonitor` en GitHub.
@@ -23,7 +22,7 @@ Si ya tienes publicada la v1.0 en GitHub Pages, descomprime el paquete y sube lo
 4. En el repositorio, ir a **Settings → Pages → Build and deployment**, seleccionar **Deploy from a branch**, rama `main` y carpeta `/(root)`. Guardar.
 5. Abrir la URL que GitHub Pages muestre cuando termine el despliegue. Habitualmente tendrá la forma `https://USUARIO.github.io/MapochoMonitor/`.
 
-No se requieren dependencias externas, claves API, paquetes npm ni un proceso de compilación.
+No se requieren claves API, paquetes npm ni un proceso de compilación. El mapa de fondo utiliza Leaflet y teselas OpenStreetMap por internet; el resto del sitio y el mapa UTM alternativo no requieren esas dependencias.
 
 Para probar localmente, ejecutar desde la carpeta raíz: `python -m http.server 8000` y abrir `http://localhost:8000/`. No abrir el HTML directamente mediante `file://`, porque los navegadores pueden bloquear la carga de JSON local.
 
@@ -33,12 +32,14 @@ Para probar localmente, ejecutar desde la carpeta raíz: `python -m http.server 
 - `styles.css`: diseño adaptable.
 - `js/bootstrap.js`: carga y validación de los archivos JSON.
 - `js/app.js`: panel, filtros, ingreso, tablas, referencias y exportación.
+- `js/mapa.js`: filtros espaciales, inventario, detalle, mapa cartográfico y vista alternativa UTM.
 - `js/charts.js`: gráficos temporales en Canvas.
 - `js/simulator.js`: reducción hipotética.
 - `data/normativa.json`: elementos, límites de riego y norma secundaria.
 - `data/incidente_2026.json`: resultados documentales desde el 25 de noviembre de 2026.
 - `data/registros_historicos.json`: datos anteriores a esa fecha, incluidos registros DGA 2016–2025.
 - `data/referencias.json`: fuentes bibliográficas e institucionales.
+- `data/estaciones.geojson`: puntos documentados y asociaciones explícitas por ID de registro.
 - `data/novedades.json`: actualizaciones fechadas y referencias (IDs existentes en el archivo de fuentes).
 - `assets/`: reservado para recursos gráficos.
 
@@ -71,6 +72,10 @@ El campo opcional `time` indica hora local solo si fue informada. Para incorpora
 El filtro «Institucionales y primarios» excluye los registros de fuentes secundarias y los manuales. Para ver las lecturas de San Enrique en las series generales, elegir `Río Mapocho → Bocatoma San Enrique → No especificada` y «Todos los registros». El gráfico especial de actualidad incorpora el criterio de captación de 0,6 mg/L sin confundirlo con la referencia de riego de 0,2 mg/L. Para datos del Maipo, seleccionar ese río; la mayoría de las nuevas mediciones tiene fracción no informada.
 
 El ingreso manual por la interfaz se guarda en el navegador de cada usuario, no en GitHub ni en una base central. Exportar CSV para respaldar los datos. Para incorporar esos datos al repositorio, es necesario validar la fuente y trasladarlos a los JSON. No se dispone de sincronización automática.
+
+## Actualizar el inventario espacial
+
+Cada punto GeoJSON conserva identificador, código, nombre, red, río, fuente, UTM original (EPSG:32719), coordenadas WGS84 (EPSG:4326, orden longitud/latitud), notas y `links` de registros. Cada vínculo tiene el ID de registro y calidad `codigo` o `nombre_red`. No añadir vínculos por mera proximidad o coincidencia de nombre entre distintas redes. Confirmar la ubicación en la tabla o informe original antes de agregar una estación. Registros sin vínculo permanecen consultables; no se dibujan en coordenadas estimadas. Las mediciones manuales no se georreferencian automáticamente.
 
 ## Advertencias e interpretación
 Los límites de la NCh 1333 se utilizan como referencias de agua para riego, no como criterio de potabilidad, inocuidad de productos agrícolas o protección universal de la biodiversidad. La norma secundaria D.S. 53/2013 tiene requisitos adicionales de evaluación, áreas de vigilancia y fracciones de analitos. No procede declarar incumplimiento de esa norma a partir de una medición aislada.
