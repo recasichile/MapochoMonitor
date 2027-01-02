@@ -49,15 +49,15 @@ function renderActualidad(){
  renderChart("recentChart","recentCaption",records,"Mn","lin",[{value:op,label:"Captación · 0,6"}]);
  $("recentBody").innerHTML=records.slice().reverse().map(r=>'<tr><td>'+fullDate(r)+'</td><td><b>'+esc(val(r))+'</b></td><td>'+esc(rate(r))+'</td><td class="'+(r.value>op?"amber":r.value<op?"green":"")+'">'+(r.value>op?"Sobre":r.value<op?"Bajo":"Igual al")+' umbral</td><td>'+sourceFor(r)+' '+pill(r)+'</td></tr>').join("");
  $("newsList").innerHTML=novedades.map(n=>'<div class="news-item"><span class="news-date">'+dateFmt(n.date)+'</span><h3>'+esc(n.title)+'</h3><p>'+esc(n.text)+'</p><p class="mini">'+n.sources.map(s=>sourceLink(s)).join(" ")+'</p></div>').join("");
- let maipo=data.filter(r=>r.river==="Río Maipo"&&r.type==="Incidente").sort((a,b)=>b.date.localeCompare(a.date));
- $("maipoResults").innerHTML=maipo.map(r=>'<div class="reading"><div><b>'+esc(eInfo(r.element)[1])+' · '+esc(r.station)+'</b><small>'+fullDate(r)+' · '+sourceFor(r)+' '+pill(r)+'</small></div><div class="reading-value"><b>'+fmt(r.value)+' mg/L</b><small>'+esc(rate(r))+' riego</small></div></div>').join("");
+ let maipo=data.filter(r=>r.river==="Río Maipo"&&r.type==="Incidente"&&["Mn","Cu","Fe","Al"].includes(r.element)).sort((a,b)=>b.date.localeCompare(a.date));
+ $("maipoResults").innerHTML=maipo.map(r=>'<div class="reading"><div><b>'+esc(eInfo(r.element)[1])+' · '+esc(r.station)+'</b><small>'+fullDate(r)+' · '+esc(r.fraction)+' · '+sourceFor(r)+' '+pill(r)+'</small></div><div class="reading-value"><b>'+esc(val(r))+' mg/L</b><small>'+esc(rate(r))+' riego</small></div></div>').join("");
 }
 function jumpToSeries(river,station,fraction){
  $("river").value=river;stations();$("station").value=station;$("fraction").value=fraction;$("confidence").value="all";$("seriesElement").value="Mn";$("period").value="inc";$("seriesScale").value="lin";
  if(location.hash==="#series")show("series");else location.hash="series";
 }
 $("goRecentSeries").onclick=()=>jumpToSeries("Río Mapocho","Bocatoma San Enrique","No especificada");
-$("goMaipoSeries").onclick=()=>jumpToSeries("Río Maipo","all","No especificada");
+$("goMaipoSeries").onclick=()=>jumpToSeries("Río Maipo","all","Total");
 renderBanner();
 const titles={mapa:["Mapa de monitoreo","Explora las redes de estaciones y concentraciones documentadas de la cuenca Mapocho–Maipo."],actualidad:["Actualidad ambiental","Nuevas lecturas documentadas, antecedentes de la emergencia y seguimiento de la cuenca Mapocho–Maipo."],panel:["Contaminantes en el agua","Compara mediciones históricas, máximos del incidente de Los Bronces y nuevos resultados con la referencia chilena para riego."],series:["Series temporales","Explora mediciones fechadas por estación y elemento. Cada registro conserva su fuente."],registro:["Registro de monitoreo","Añade resultados de laboratorio actuales o anteriores, con los metadatos de la muestra."],sim:["Simulación de reducción","Explora cómo cambiaría la razón respecto del límite en un escenario aritmético de reducción."],fuentes:["Normativa y referencias","Consulta los criterios de comparación, los documentos y el respaldo de cada cifra."]};
 let currentView="panel";function render(){if(currentView==="panel")renderPanel();if(currentView==="mapa")renderMap();if(currentView==="actualidad")renderActualidad();if(currentView==="series")renderSeries();if(currentView==="sim")renderSim();if(currentView==="registro")renderUsers()}

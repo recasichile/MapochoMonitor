@@ -304,5 +304,83 @@
     "title": "Autoridades establecen mesa técnica permanente para prevenir riesgos asociados a derrames mineros (30/12/2026).",
     "url": "https://mma.gob.cl/ohiggins-autoridades-establecen-mesa-tecnica-permanente-para-prevenir-riesgos-asociados-a-derrames-mineros/",
     "kind": "Comunicado institucional"
+  },
+  "GOB28": {
+    "name": "Gobierno de Chile",
+    "title": "Actualización Los Bronces: comienza extracción permanente de solución ácida desde el tranque Pérez Caldera (28/12/2026). Confirma Mn 0,390 mg/L a las 07:00.",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-comienza-la-extraccion-permanente-de-s/",
+    "kind": "Comunicado institucional"
+  },
+  "GOB31": {
+    "name": "Gobierno de Chile",
+    "title": "Actualización Los Bronces: primer fondo de US$100 millones; 16 de 22 medidas implementadas; lectura matinal de San Enrique (31/12/2026).",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-anglo-american-anuncia-primer-fondo-de/",
+    "kind": "Comunicado institucional"
+  },
+  "GOB0101": {
+    "name": "Gobierno de Chile",
+    "title": "Actualización Los Bronces: 18 de las 30 medidas exigidas terminadas; lectura de San Enrique del 01/01/2027 (07:00).",
+    "url": "https://www.gob.cl/noticias/actualizacion-los-bronces-18-de-las-30-medidas-exigidas-a-anglo/",
+    "kind": "Comunicado institucional"
+  },
+  "GOBREP0101": {
+    "name": "Gobierno de Chile · Reporte Mapocho",
+    "title": "Estado del día 01/01/2027, 07:00: 0,416 mg/L, Aguas Andinas; 0,400 mg/L el día previo; 14 campañas DGA. Portal dinámico; consultar la fecha de su versión.",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "kind": "Reporte institucional dinámico"
+  },
+  "SBAP31": {
+    "name": "Servicio de Biodiversidad y Áreas Protegidas",
+    "title": "Programa de monitoreo para evaluar el impacto en la biodiversidad de la cuenca del río Mapocho (31/12/2026); primer informe previsto a fines de marzo de 2027.",
+    "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/12/31/sbap-desarrolla-programa-de-monitoreo-para-evaluar-el-impacto-en-la-biodiversidad-de-la-cuenca-del-r%C3%ADo-mapocho",
+    "kind": "Comunicado institucional"
+  },
+  "FISC31": {
+    "name": "Emol · declaraciones de Fiscalía Metropolitana Oriente",
+    "title": "Contaminación del Mapocho: Fiscalía investiga reportes de posible muerte de fauna (31/12/2026). Causalidad no establecida; diligencias en curso.",
+    "url": "https://www.emol.com/noticias/Nacional/2026/12/31/1221463/fiscal-animales-muertos-mapocho.html",
+    "kind": "Fuente periodística · declaración atribuida"
+  },
+  "ECO0101": {
+    "name": "EcoClic · historial de Reporte Mapocho",
+    "title": "Historial de observaciones del reporte: lectura del 31/12/2026 a las 07:00 (0,400 mg/L); consulta corroborada por los balances gubernamentales. Portal independiente dinámico.",
+    "url": "https://www.ecoclic.cl/",
+    "kind": "Compilación secundaria"
+  },
+  "OSD0102": {
+    "name": "LB/26 · OSData, tabla de mediciones",
+    "title": "Tabla de manganeso disuelto; reportes del titular a SMA del 27 al 30/12/2026, hora y punto. Consultada 02/01/2027; los anexos originales no se pudieron cotejar.",
+    "url": "https://osdata.cl/es/mediciones",
+    "kind": "Compilación secundaria"
+  },
+  "AA30CARTA": {
+    "name": "Anglo American Sur · expediente SNIFA",
+    "title": "Carta de reporte MUT del 30/12/2026; confirma envío de reporte diario y anexos, no contiene la tabla de resultados.",
+    "url": "https://snifa.sma.gob.cl/General/Descargar/2071300009461",
+    "kind": "Documento primario del titular · carta"
+  },
+  "DGA423": {
+    "name": "Dirección General de Aguas · Laboratorio Ambiental",
+    "title": "Informe de ensayo N.º 423/26, NSCA Maipo seguimiento, muestra 17/12/2026 11:05 (05722002-3), emitido 22/12/2026; pp. 1–4, método SM 3120B y métodos indicados.",
+    "url": "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20423-26.pdf#page=1",
+    "kind": "Informe primario de laboratorio"
+  },
+  "DGA440": {
+    "name": "Dirección General de Aguas · Laboratorio Ambiental",
+    "title": "Informe de ensayo preliminar N.º 440/26 (#20261313), derrame Los Bronces, cuatro muestras del 22/12/2026; emitido 28/12/2026; pp. 1–5. Solo resultados informados, sin parámetros pendientes o suspendidos.",
+    "url": "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20440-26.pdf#page=1",
+    "kind": "Informe primario de laboratorio · preliminar"
+  },
+  "DMCALM": {
+    "name": "Dirección Meteorológica de Chile · SACLIM",
+    "title": "Ficha DGA 05722002-3 / DMC 330134, Río Mapocho en Los Almendros. Coordenadas corroboran el sector de E7, no RM-LA.",
+    "url": "https://climatologia.meteochile.gob.cl/application/informacion/fichaDeEstacion/330134",
+    "kind": "Metadatos oficiales de estación"
+  },
+  "MUNALM": {
+    "name": "Municipalidad de Lo Barnechea",
+    "title": "Evaluación ambiental estratégica PRC, tabla 8.3-9 (BNA-DGA); estación 05722002-3 a E 365020, N 6306679, a unos 14 m del punto E7 (no se cambia la coordenada original SMA).",
+    "url": "https://lobarnechea.cl/wp-content/uploads/2025/11/EVALUACION-AMBIENTAL-ESTRATEGICA-ACTUALIZACION-DE-PRC-1.pdf#page=131",
+    "kind": "Documento municipal · metadatos"
   }
 }

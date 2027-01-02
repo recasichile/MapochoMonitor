@@ -1,15 +1,83 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Corte documental: nuevas mediciones y ensayos DGA",
+    "text": "Se incorporan las lecturas oficiales de San Enrique del 31/12 (0,400 mg/L) y 01/01 (0,416 mg/L), se corrige el 28/12 a 0,390 mg/L según el comunicado oficial y se agregan resultados retrospectivos de los ensayos DGA 423/26 y 440/26. Al cierre de esta revisión no se localizó una lectura oficial del 02/01. La fecha de revisión no es la de muestreo.",
+    "sources": [
+      "GOB28",
+      "GOB31",
+      "GOB0101",
+      "DGA423",
+      "DGA440"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "San Enrique: seis mañanas bajo el umbral operativo",
+    "text": "La lectura de las 07:00 fue 0,416 mg/L: aumentó 0,016 mg/L respecto del 31/12, pero continúa bajo 0,6 mg/L para captación y sobre 0,2 mg/L como referencia de riego. El Gobierno informó 19 de 19 bocatomas de riego operativas y 14 campañas DGA. No equivale a seguridad del agua cruda ni recuperación de la cuenca.",
+    "sources": [
+      "GOB0101",
+      "GOBREP0101",
+      "N"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "18 de 30 medidas de mitigación completadas",
+    "text": "El balance gubernamental elevó el total de medidas requeridas de 22 a 30; 18 estaban terminadas. Se reportó mayor estabilidad, sin nuevos derrames, con piscinas de acopio cerca del 52 % y exigencia de acelerar el vaciamiento de Pérez Caldera de unos 30 a 100 L/s. Persistían la alerta sanitaria, la emergencia agrícola y la paralización minera hasta el 15/01 según la SMA, además de las exigencias de Sernageomin.",
+    "sources": [
+      "GOB0101",
+      "GOBREP0101"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "SBAP: monitoreo de biodiversidad desde la cordillera al mar",
+    "text": "El Servicio de Biodiversidad y Áreas Protegidas informó inspecciones desde el 21/12, incluyendo parque Santa Rosa (Lo Barnechea), áreas urbanas, El Monte, Melipilla, el Santuario de la Naturaleza Río Maipo y un punto de control en Las Cruces. El primer informe técnico se prevé a fines de marzo de 2027 y se prepara seguimiento de largo plazo. Son inspecciones iniciales y no descartan efectos diferidos ni demuestran recuperación ecológica. El balance gubernamental del 31/12 señaló que no se habían detectado afectaciones en las especies observadas durante esos monitoreos; no es una evaluación integral ni invalida otros reportes en investigación.",
+    "sources": [
+      "SBAP31",
+      "MMA29",
+      "GOB31"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Fiscalía investiga reportes de posible mortalidad de fauna",
+    "text": "La fiscal regional informó a la prensa diligencias sobre reportes de animales presuntamente muertos, entre ellos peces y aves en el Club de Golf Los Leones. No se incorporan como mortalidades confirmadas ni atribuibles al derrame: faltan resultados de peritajes y determinación de causalidad.",
+    "sources": [
+      "FISC31",
+      "SBAP31"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Compensaciones y nuevas muestras de vegetales",
+    "text": "El balance gubernamental informó que el titular anunció un fondo inicial de US$100 millones para compensaciones, con reglas y desembolsos pendientes; a esa fecha 16 de 22 medidas estaban ejecutadas. Las 11 nuevas muestras de vegetales analizadas cumplieron la normativa sanitaria, según la autoridad. Se mantiene la vigilancia de suelos, plantas y ecosistemas; estos resultados no representan todos los predios ni la calidad del agua cruda.",
+    "sources": [
+      "GOB31"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Revisión documental y georreferenciación",
-    "text": "Al cierre de esta revisión no se localizó una nueva lectura oficial de San Enrique del 31 de diciembre. La última confirmada es la del 30/12 (07:00). Se incorpora la red fluvial E1–E14 solicitada por SMA, junto con puntos de la RCA del titular y estaciones de observación NSCA. El RETC dispone de capas y datos abiertos que serán priorizados para nuevas integraciones.",
+    "text": "Al corte de la primera publicación de la v1.2 no se había localizado la lectura oficial del 31/12. Ya fue incorporada en la actualización del 02/01. Se incorporó el inventario de estaciones SMA, RCA del titular y NSCA, con referencias geográficas.",
     "sources": [
       "GOB30",
+      "GOB31",
       "GEO_SMA",
       "GEO_CEA",
       "GEO_NSCA",
       "RETGEO",
       "RETC"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Manganeso disuelto: diferencias entre puntos de seguimiento",
+    "text": "La compilación LB/26 cita para el 30/12 1,06 mg/L de Mn disuelto en Los Almendros (RM-LA, 11:15) y 0,732 mg/L aguas arriba de la planta San Enrique (06:23). Son resultados secundarios del titular pendientes de cotejo con sus anexos; no se mezclan con la lectura oficial de 07:00 de la bocatoma.",
+    "sources": [
+      "OSD0102",
+      "AA30CARTA"
     ]
   },
   {
@@ -38,7 +106,7 @@
   },
   {
     "date": "2026-12-30",
-    "title": "San Enrique: última lectura matinal disponible",
+    "title": "San Enrique: lectura matinal del 30 de diciembre",
     "text": "La vocería del Gobierno difundió 0,485 mg/L a las 07:00. Las 19 bocatomas de riego seguían abiertas y la faena minera continuaba clausurada. El resultado de agua cruda no implica que las plantas estén operando ni certifica la recuperación ecológica.",
     "sources": [
       "GOB30",

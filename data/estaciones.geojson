@@ -226,9 +226,109 @@
           {
             "id": "v11-036",
             "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-010",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-011",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-012",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-013",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-014",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-015",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-016",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-017",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-018",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-019",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-020",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-021",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-022",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-023",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-024",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-025",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-026",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-027",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-028",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-029",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-030",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-031",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-032",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-033",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-034",
+            "quality": "nombre_red"
           }
         ],
-        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
+        "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas. El ensayo DGA 423/26 identifica la estación 05722002-3; metadatos DMC [DMCALM] y municipio [MUNALM] corroboran el sector de E7, con coordenada municipal a unos 14 m de la SMA. La coordenada exacta individual de la muestra no se informa.",
         "station_code": ""
       }
     },
@@ -283,6 +383,94 @@
           {
             "id": "v11-040",
             "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-035",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-036",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-037",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-038",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-039",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-040",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-041",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-042",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-043",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-044",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-045",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-046",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-047",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-048",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-049",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-050",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-051",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-052",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-053",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-054",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-055",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-056",
+            "quality": "nombre_red"
           }
         ],
         "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
@@ -310,7 +498,96 @@
           "north": 6292656,
           "epsg": 32719
         },
-        "links": [],
+        "links": [
+          {
+            "id": "v12a-057",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-058",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-059",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-060",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-061",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-062",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-063",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-064",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-065",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-066",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-067",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-068",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-069",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-070",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-071",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-072",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-073",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-074",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-075",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-076",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-077",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-078",
+            "quality": "nombre_red"
+          }
+        ],
         "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
         "station_code": ""
       }
@@ -348,6 +625,94 @@
           {
             "id": "v11-039",
             "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-079",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-080",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-081",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-082",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-083",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-084",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-085",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-086",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-087",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-088",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-089",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-090",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-091",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-092",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-093",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-094",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-095",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-096",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-097",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-098",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-099",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-100",
+            "quality": "nombre_red"
           }
         ],
         "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
@@ -375,7 +740,96 @@
           "north": 6266193,
           "epsg": 32719
         },
-        "links": [],
+        "links": [
+          {
+            "id": "v12a-101",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-102",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-103",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-104",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-105",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-106",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-107",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-108",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-109",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-110",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-111",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-112",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-113",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-114",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-115",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-116",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-117",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-118",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-119",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-120",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-121",
+            "quality": "nombre_red"
+          },
+          {
+            "id": "v12a-122",
+            "quality": "nombre_red"
+          }
+        ],
         "note": "Punto del programa SMA. Si hay registros vinculados, corresponden a la misma denominación/sector de la DGA, con coordenada individual de muestreo no cotejada. No confundir con otros puntos de redes distintas.",
         "station_code": ""
       }
@@ -796,6 +1250,22 @@
           },
           {
             "id": "v11-027",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12a-003",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12a-005",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12a-007",
+            "quality": "codigo"
+          },
+          {
+            "id": "v12a-009",
             "quality": "codigo"
           }
         ],

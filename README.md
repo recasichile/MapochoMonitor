@@ -2,17 +2,27 @@
 
 Observatorio independiente de calidad del agua y elementos potencialmente tóxicos de la cuenca Mapocho–Maipo, Chile. Herramienta educativa y de investigación desde la medicina de la conservación y Una Salud.
 
-**Proyecto de Jorge Leichtle · 2026.** Corte documental: 31 de diciembre de 2026.
+**Proyecto de Jorge Leichtle · 2026–2027.** Corte documental: 2 de enero de 2027.
 
-## Versión 1.2 (31/12/2026)
+## Versión 1.2 — actualización documental (02/01/2027)
 
-Si ya publicaste la v1.1, descomprime el paquete y sube **todos los archivos y carpetas interiores** a la raíz de la rama `main`, sustituyendo los archivos existentes. El paquete está completo y conserva los 298 registros anteriores, incluidos los 159 históricos. Añade 14 resultados recuperados de publicaciones secundarias (312 registros en total), mejora el respaldo documental de siete lecturas matinales de San Enrique sin modificar sus valores, e incorpora un inventario espacial de 23 puntos.
+Esta actualización conserva la versión 1.2, la interfaz y las 23 estaciones georreferenciadas. El paquete reemplaza los archivos de igual nombre en la raíz de `main`.
+
+- Se amplía la base de 312 a **434 registros** (159 históricos y 275 del incidente). Se incorporan 122 resultados: dos lecturas de San Enrique del 31/12 y 01/01, siete mediciones disueltas del titular del 27–30/12 citadas por LB/26 (secundarias, anexos pendientes de verificación), y 113 resultados de informes primarios DGA 423/26 (25) y 440/26 (88). Los dos ensayos corresponden respectivamente al 17 y 22 de diciembre, no a mediciones realizadas el 2 de enero; el 440/26 es preliminar.
+- La lectura de San Enrique del 28/12 se corrige de 0,391 a 0,390 mg/L siguiendo el comunicado gubernamental original [GOB28]; se conserva el valor anterior y su fuente [SE28] en el campo detalle. Las lecturas nuevas son 0,400 mg/L (31/12) y 0,416 mg/L (01/01, 07:00). No se localizó una lectura oficial del 02/01 al cierre de la revisión.
+- Se vinculan 117 registros adicionales a estaciones existentes; total: 347 asociaciones explícitas y 87 sin ubicación cotejada. El ensayo 423/26 identifica la estación DGA 05722002-3, vinculada al sector E7; se mantiene separada de la red RCA RM-LA. Las asociaciones DGA 440/26 son por nombre/sector de estación, no por coordenadas de muestra verificadas. Se conservan resultados censurados con su límite de detección y no se importan parámetros pendientes o suspendidos.
+- Se actualiza el seguimiento de medidas (18/30), el fondo inicial anunciado de US$100 millones, el cierre de la faena, las campañas DGA, el programa de biodiversidad del SBAP y la información sobre diligencias relativas a mortalidad de fauna **sin atribución causal confirmada**.
+- Todas las referencias incorporadas se encuentran en `data/referencias.json`. Las novedades fueron fechadas según publicación o revisión. No se requiere modificar la arquitectura de GitHub Pages.
+
+## Versión 1.2 — publicación inicial (31/12/2026)
+
+La primera publicación de la versión 1.2 conservó los 298 registros anteriores, incluidos los 159 históricos. Añadió 14 resultados recuperados de compilaciones secundarias (312 en esa publicación), mejoró el respaldo documental de siete lecturas matinales de San Enrique e incorporó el inventario espacial de 23 puntos.
 
 - 14 estaciones E1–E14 del programa fluvial SMA, 5 puntos de la RCA del titular / CEA y 4 estaciones de la red NSCA/DGA. Coordenadas extraídas de las tablas de documentos primarios y transformadas de UTM WGS84 huso 19S a longitud/latitud WGS84.
 - 230 registros vinculados explícitamente por código o por denominación/red; 82 quedan sin asociación cartográfica cotejada. Asociar una estación por nombre no equivale a verificar las coordenadas de cada muestra. Los Almendros E7 y RM-LA se mantienen separados por sus distintas coordenadas y redes. San Enrique no se ubica por aproximación; se consulta en la lista de registros sin ubicación cotejada.
 - Mapa interactivo con filtros propios por elemento, fracción, periodo, fecha, red y respaldo; detalle, historial por punto, exportación CSV y descarga GeoJSON. Se representa el máximo cuantificado de la última fecha disponible, de la fecha exacta o del periodo, según el selector. Los registros censurados se distinguen y no se clasifican como concentraciones cuantificadas. Puntos sin registros se representan en gris. Las razones se refieren exclusivamente a la NCh 1333 para riego; no se estima riesgo ecológico ni se interpolan valores entre puntos.
 - Se incorpora cartografía Leaflet 1.9.4 y OpenStreetMap, cargada al abrir el mapa; si no hay acceso a esos servicios, permanece disponible la vista interactiva de las coordenadas UTM documentadas.
-- Último valor matinal confirmado en San Enrique: 0,485 mg/L el 30/12/2026 a las 07:00. No se localizó una lectura oficial del 31/12 al cierre de la revisión. El corte documental es una fecha de revisión, no de muestreo. Se incorpora el avance de medidas del comunicado oficial del 30/12 la referencia al catálogo RETC de datos/capas, el informe de situación N.º 3 de Naciones Unidas Chile (30/12, 10:30), y la nueva mesa preventiva y vigilancia costera informada por MMA O’Higgins el 30/12.
+- En el corte inicial, la última lectura matinal localizada fue 0,485 mg/L el 30/12/2026 a las 07:00; la lectura del 31/12 se incorporó posteriormente en la actualización del 02/01. El corte documental es una fecha de revisión, no de muestreo. Se incorpora el avance de medidas del comunicado oficial del 30/12, la referencia al catálogo RETC de datos/capas, el informe de situación N.º 3 de Naciones Unidas Chile (30/12, 10:30), y la nueva mesa preventiva y vigilancia costera informada por MMA O’Higgins el 30/12.
 - Incorporación retrospectiva de 14 resultados del San Francisco y otros afluentes (26/11, 01/12, 04/12 y 22/12); publicaciones secundarias pendientes de cotejo con sus ensayos originales. No son mediciones del 31/12.
 
 ### Publicación inicial en GitHub Pages
